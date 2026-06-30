@@ -1,0 +1,6 @@
+{
+  "name": "IBOTSHOPLINE",
+  "description": "Premium Luxury Majestic 7-Piece Watch Set and Integrated Order CRM.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
